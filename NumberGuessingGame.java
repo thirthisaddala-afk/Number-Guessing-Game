@@ -1,5 +1,3 @@
-// Program: Number Guessing Game
-
 import java.util.Scanner;
 import java.util.Random;
 
@@ -21,11 +19,9 @@ class NumberGuessingGame {
 
             if (guess > number) {
                 System.out.println("Too High!");
-            } 
-            else if (guess < number) {
+            } else if (guess < number) {
                 System.out.println("Too Low!");
-            } 
-            else {
+            } else {
                 System.out.println("Congratulations! Correct Guess!");
             }
 
